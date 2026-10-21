@@ -1,0 +1,5 @@
+# Shell-Skripte immer mit LF, sonst scheitert ./mvnw unter Linux/CI und Git Bash
+mvnw text eol=lf
+*.sh text eol=lf
+# Windows-Skripte mit CRLF
+*.cmd text eol=crlf
