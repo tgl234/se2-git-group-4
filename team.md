@@ -1,13 +1,13 @@
 # Unser Team
 
 ## Teamname
-TBD
+Gruppe 4
 
 ## Teammotto
-TBD
+Läuft noch
 
 ## Lieblings-IDE
-TBD
+Visual-Studio-Code
 
 ## Mitglieder
 Pro Person eine Datei im Ordner members/.
