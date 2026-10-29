@@ -1,7 +1,7 @@
 # Unser Team
 
 ## Teamname
-TBD
+Snapshot Squad
 
 ## Teammotto
 Ein Album, fünf Branches, null Panik.
