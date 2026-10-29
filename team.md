@@ -3,7 +3,7 @@
 ## Teamname
 TBD
 
-## Teammotto#
+## Teammotto
 Ein Album, fünf Branches, null Panik.
 
 ## Lieblings-IDE
