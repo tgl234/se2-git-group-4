@@ -4,7 +4,7 @@
 TBD
 
 ## Teammotto
-TBD
+Wo trinken eine Ehre ist, darf Kotzen keine Schande sein
 
 ## Lieblings-IDE
 TBD
