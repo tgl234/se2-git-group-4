@@ -1,7 +1,7 @@
 # Unser Team
 
 ## Teamname
-TBD
+TSG
 
 ## Teammotto
 TBD
