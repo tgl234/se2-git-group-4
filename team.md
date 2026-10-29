@@ -1,7 +1,7 @@
 # Unser Team
 
 ## Teamname
-Gruppe 4
+TSG
 
 ## Teammotto
 Ein Album, fünf Branches, null Panik.
