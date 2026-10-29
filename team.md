@@ -3,8 +3,7 @@
 ## Teamname
 TBD
 
-## Teammotto
-Wo trinken eine Ehre ist, darf Kotzen keine Schande sein
+## Teammotto#
 Ein Album, fünf Branches, null Panik.
 
 ## Lieblings-IDE
