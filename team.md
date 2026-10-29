@@ -4,7 +4,7 @@
 TBD
 
 ## Teammotto
-TBD
+Ein Album, fünf Branches, null Panik.
 
 ## Lieblings-IDE
 TBD
